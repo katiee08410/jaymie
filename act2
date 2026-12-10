@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="main">
+            <div class="navbar">
+                <div class="icon">
+                    <h2 class="logo"></h2>
+                </div>
+                <div class="menu">
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="student.html">Student Info</a></li>
+                        <li><a href="song.html">Song</a></li>
+                        <li><a href="poem.html">Poem</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="content">
+            <h1>Jaymie's Home Page</h1>
+            <p>Hello! I'm Jaymie, and welcome to my home page!</p>
+            <h1>My Skills</h1>
+            <p>Skills: HTML and Java</p>
+            <h1>About Me</h1>
+            <p>Computer Science student. I love learning how to code and I am always looking for new skills.</p>
+        </div>
+    </main>
+</body>
